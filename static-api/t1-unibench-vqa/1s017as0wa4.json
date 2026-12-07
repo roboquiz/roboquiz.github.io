@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-deepseek-v4-1-flash-rec-cover_blocks-rec5","modelId":"deepseek-v4-1-flash","split":"REC","taskId":"cover_blocks","instruction":"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.","initial":[],"checkpoints":[]}

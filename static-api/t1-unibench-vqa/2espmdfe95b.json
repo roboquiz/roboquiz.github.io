@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-store_tools_in_toolbox-rec1","modelId":"gpt-6-1-sol","split":"REC","taskId":"store_tools_in_toolbox","instruction":"Put all four tools into their own matching toolbox slots, release them and return both robot arms home.","initial":[],"checkpoints":[]}

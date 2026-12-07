@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-find_category_outlier-rec5","modelId":"gpt-6-1-sol","split":"REC","taskId":"find_category_outlier","instruction":"Lift the object whose category differs from the other two and hold it steadily above the table for a while. Leave the other two objects undisturbed.","initial":[],"checkpoints":[]}

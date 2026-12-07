@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-set_button_colors-rec1","modelId":"gpt-6-1-sol","split":"REC","taskId":"set_button_colors","instruction":"Press and release the buttons until the left button is red and the right button is blue. Leave both buttons fully released when finished.","initial":[],"checkpoints":[]}

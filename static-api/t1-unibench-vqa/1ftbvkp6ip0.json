@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-store_tools_in_toolbox-rec3","modelId":"gpt-6-1-sol","split":"REC","taskId":"store_tools_in_toolbox","instruction":"Place each tool into its matching position in the toolbox, then reset the robot arm.","initial":[],"checkpoints":[]}

@@ -1,0 +1,96 @@
+{
+  "_framework-BgSIrAUN.js": {
+    "file": "_next/static/chunks/framework-BgSIrAUN.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js"
+    ]
+  },
+  "_rolldown-runtime-C60lm6uB.js": {
+    "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+    "name": "rolldown-runtime"
+  },
+  "_static-site-CzEdeyXf.js": {
+    "file": "_next/static/chunks/static-site-CzEdeyXf.js",
+    "name": "static-site"
+  },
+  "app/components/acwm600-results.tsx": {
+    "file": "_next/static/chunks/acwm600-results-TaA-VxwT.js",
+    "name": "acwm600-results",
+    "src": "app/components/acwm600-results.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_static-site-CzEdeyXf.js",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
+  "app/dashboard-client.tsx": {
+    "file": "_next/static/chunks/dashboard-client-SgVLbs2_.js",
+    "name": "dashboard-client",
+    "src": "app/dashboard-client.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_static-site-CzEdeyXf.js",
+      "_framework-BgSIrAUN.js"
+    ],
+    "dynamicImports": [
+      "node_modules/three/build/three.module.js",
+      "node_modules/three/examples/jsm/environments/RoomEnvironment.js",
+      "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "app/components/acwm600-results.tsx"
+    ]
+  },
+  "node_modules/three/build/three.module.js": {
+    "file": "_next/static/chunks/three.module-CUoFsGXo.js",
+    "name": "three.module",
+    "src": "node_modules/three/build/three.module.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/three/examples/jsm/environments/RoomEnvironment.js": {
+    "file": "_next/static/chunks/RoomEnvironment-DfSWj2Ul.js",
+    "name": "RoomEnvironment",
+    "src": "node_modules/three/examples/jsm/environments/RoomEnvironment.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/three/build/three.module.js"
+    ]
+  },
+  "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js": {
+    "file": "_next/static/chunks/BufferGeometryUtils-C39Zw2Cl.js",
+    "name": "BufferGeometryUtils",
+    "src": "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/three/build/three.module.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-BOGsUaxd.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/index-BwWqUiHU.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-BgSIrAUN.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-app-browser-entry",
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "app/dashboard-client.tsx"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-glm-5-3-flash-rec-fold_clothes-rec5","modelId":"glm-5-3-flash","split":"REC","taskId":"fold_clothes","instruction":"Fold the lower part, then the left sleeve, and finally the right sleeve, using the reference fold lines and target regions; then reset the robot arm.","initial":[],"checkpoints":[]}
