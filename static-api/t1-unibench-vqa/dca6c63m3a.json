@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-deepseek-v4-1-flash-rec-solve_equation-rec3","modelId":"deepseek-v4-1-flash","split":"REC","taskId":"solve_equation","instruction":"Complete the equation by selecting the correct missing number or operator and placing it on the pad, then reset the robot arm.","initial":[],"checkpoints":[]}

@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-deepseek-v4-1-flash-rec-fold_clothes-rec3","modelId":"deepseek-v4-1-flash","split":"REC","taskId":"fold_clothes","instruction":"Fold the right sleeve, then the left sleeve, and finally the lower part, using the reference fold lines and target regions; then reset the robot arm.","initial":[],"checkpoints":[]}

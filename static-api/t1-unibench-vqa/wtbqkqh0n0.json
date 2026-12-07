@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-classify_objects_by_language-rec3","modelId":"gpt-6-1-sol","split":"REC","taskId":"classify_objects_by_language","instruction":"Put chocolate bar objects into the left basket, pepper objects into the middle basket, and wooden toy objects into the right basket, then reset the robot arm.","initial":[],"checkpoints":[]}

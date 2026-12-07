@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-glm-5-3-flash-rec-hold_water_mug-rec3","modelId":"glm-5-3-flash","split":"REC","taskId":"hold_water_mug","instruction":"Lift the water-filled mug off the table and hold it upright and steady for a while, keeping the water in the mug.","initial":[],"checkpoints":[]}

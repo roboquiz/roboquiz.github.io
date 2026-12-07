@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-gpt-6-1-sol-rec-fold_clothes-rec1","modelId":"gpt-6-1-sol","split":"REC","taskId":"fold_clothes","instruction":"Fold the left sleeve, then the right sleeve, and finally the lower part, using the reference fold lines and target regions; then reset the robot arm.","initial":[],"checkpoints":[]}

@@ -1,0 +1,1 @@
+{"episodeId":"t1-unibench24-final-20261102-v1-glm-5-3-flash-rec-insert_key-rec1","modelId":"glm-5-3-flash","split":"REC","taskId":"insert_key","instruction":"Pick up the key, hand it to the other hand, insert it into the slot and turn it.","initial":[],"checkpoints":[]}
