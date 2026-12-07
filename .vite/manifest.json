@@ -26,7 +26,7 @@
     ]
   },
   "app/dashboard-client.tsx": {
-    "file": "_next/static/chunks/dashboard-client-SgVLbs2_.js",
+    "file": "_next/static/chunks/dashboard-client-DhlEqK8R.js",
     "name": "dashboard-client",
     "src": "app/dashboard-client.tsx",
     "isDynamicEntry": true,
@@ -68,7 +68,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BOGsUaxd.js",
+    "file": "_next/static/chunks/layout-segment-context-CxELPHJ2.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -79,7 +79,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-BwWqUiHU.js",
+    "file": "_next/static/chunks/index-j7HJX2ho.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
