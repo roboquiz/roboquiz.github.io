@@ -19,3 +19,7 @@ this behavior forward when rebuilding this static snapshot.
 
 Run `python tools/install_homepage_epigraph.py` after rebuilding to carry forward
 the homepage quotation styling.
+
+The [technical report PDF](https://roboquiz.github.io/RoboQuiz-1.0.pdf) is served
+directly by this site. Keep `RoboQuiz-1.0.pdf` at the site root and run
+`python tools/install_report_link.py` after rebuilding to restore the homepage links.
