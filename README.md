@@ -12,3 +12,10 @@ The T3 standings include **Pelican-Unify-2.0-Nano-Preview**. To carry its overal
 and per-task data forward after rebuilding the static snapshot, run
 `python tools/install_t3_result.py tools/data/pelican_unify_t3.json`.
 The cross-track analysis uses the seven-policy cohort.
+
+The leaderboard graphic and its preview cards default to the same Overall metric
+as the track tables. Run `python tools/install_overall_leaderboard.py` to carry
+this behavior forward when rebuilding this static snapshot.
+
+Run `python tools/install_homepage_epigraph.py` after rebuilding to carry forward
+the homepage quotation styling.

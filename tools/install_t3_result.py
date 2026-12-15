@@ -88,6 +88,10 @@ def rewrite_release(assets, dashboard, result):
     if payload == assets[dashboard]:
         return {}, {}
     assets[dashboard] = payload
+    return refresh_bundles(assets, dashboard)
+
+
+def refresh_bundles(assets, dashboard):
     affected = {dashboard}
     while True:
         dependents = {name for name, text in assets.items() if any(target in text for target in affected)}
