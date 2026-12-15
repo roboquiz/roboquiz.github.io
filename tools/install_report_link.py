@@ -9,13 +9,22 @@ from install_t3_result import MANIFEST, ROOT, refresh_bundles
 
 REPORT_PATH = '/RoboQuiz-1.0.pdf'
 LINK_TEXT = 'Technical report (PDF)'
-REACT_LINK = (
+ICON_PATH = '/brand/community/pdf.svg'
+REACT_LINK_PREFIX = (
     '(0,U.jsx)(`a`,{className:`heroSecondary`,'
-    f'href:`{REPORT_PATH}`,target:`_blank`,rel:`noreferrer`,children:`{LINK_TEXT}`' + '})'
+    f'href:`{REPORT_PATH}`,target:`_blank`,rel:`noreferrer`'
 )
+HTML_LINK_PREFIX = f'<a class="heroSecondary" href="{REPORT_PATH}" target="_blank" rel="noreferrer"'
+OLD_REACT_LINK = REACT_LINK_PREFIX + f',children:`{LINK_TEXT}`' + '})'
+OLD_HTML_LINK = HTML_LINK_PREFIX + f'>{LINK_TEXT}</a>'
+REACT_LINK = (
+    REACT_LINK_PREFIX + f',"aria-label":`{LINK_TEXT}`,title:`{LINK_TEXT}`,children:['
+    '(0,U.jsx)(`img`,{className:`linkMark`,'
+    f'src:`{ICON_PATH}`,alt:``,width:20,height:20,style:{{height:20}}' + '}),`PDF`]})'
+).replace('(0,U.jsx)(`a`', '(0,U.jsxs)(`a`', 1)
 HTML_LINK = (
-    f'<a class="heroSecondary" href="{REPORT_PATH}" '
-    f'target="_blank" rel="noreferrer">{LINK_TEXT}</a>'
+    HTML_LINK_PREFIX + f' aria-label="{LINK_TEXT}" title="{LINK_TEXT}">'
+    f'<img class="linkMark" src="{ICON_PATH}" alt="" width="20" height="20" style="height:20px"/>PDF</a>'
 )
 
 
@@ -29,17 +38,21 @@ def main():
     html = homepage.read_text()
     if source.count(REACT_LINK) == html.count(HTML_LINK) == 2:
         return
-    marker = '(0,U.jsx)(b,{size:17})]}),(0,U.jsx)(Pi,{})'
-    if source.count(marker) != 2:
-        raise ValueError('Expected a community CTA after each homepage leaderboard button')
-    html, matches = re.subn(
-        r'(<div class="heroCtas(?: storyCtas)?"><button\b[^>]*>Explore leaderboards .*?</button>)',
-        lambda match: match[0] + HTML_LINK,
-        html,
-    )
-    if matches != 2:
-        raise ValueError('Expected two prerendered homepage leaderboard buttons')
-    assets[dashboard.name] = source.replace(marker, marker.replace('(0,U.jsx)(Pi,{})', REACT_LINK + ',(0,U.jsx)(Pi,{})'))
+    if source.count(OLD_REACT_LINK) == html.count(OLD_HTML_LINK) == 2:
+        assets[dashboard.name] = source.replace(OLD_REACT_LINK, REACT_LINK)
+        html = html.replace(OLD_HTML_LINK, HTML_LINK)
+    else:
+        marker = '(0,U.jsx)(b,{size:17})]}),(0,U.jsx)(Pi,{})'
+        if source.count(marker) != 2:
+            raise ValueError('Expected a community CTA after each homepage leaderboard button')
+        html, matches = re.subn(
+            r'(<div class="heroCtas(?: storyCtas)?"><button\b[^>]*>Explore leaderboards .*?</button>)',
+            lambda match: match[0] + HTML_LINK,
+            html,
+        )
+        if matches != 2:
+            raise ValueError('Expected two prerendered homepage leaderboard buttons')
+        assets[dashboard.name] = source.replace(marker, marker.replace('(0,U.jsx)(Pi,{})', REACT_LINK + ',(0,U.jsx)(Pi,{})'))
     replacements, updates = refresh_bundles(assets, dashboard.name)
     for name, text in updates.items():
         dashboard.with_name(name).write_text(text)

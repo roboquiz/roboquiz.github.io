@@ -19,6 +19,8 @@ this behavior forward when rebuilding this static snapshot.
 
 Run `python tools/install_homepage_epigraph.py` after rebuilding to carry forward
 the homepage quotation styling.
+Run `python tools/restore_t1_tour_title.py` if the rebuilt homepage is missing
+the T1 tour title.
 
 The [technical report PDF](https://roboquiz.github.io/RoboQuiz-1.0.pdf) is served
 directly by this site. Keep `RoboQuiz-1.0.pdf` at the site root and run
