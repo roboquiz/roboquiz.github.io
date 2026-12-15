@@ -1,0 +1,748 @@
+{
+  "n": 599,
+  "successes": 158,
+  "process_n": 599,
+  "metrics": {
+    "G": {
+      "tsr": 27.67,
+      "subtask": 33.06,
+      "interaction": 68.41,
+      "motion": 47.52,
+      "score": 26.1125
+    },
+    "R": {
+      "tsr": 24.92,
+      "subtask": 31.49,
+      "interaction": 76.13,
+      "motion": 48.43,
+      "score": 25.5492
+    },
+    "F": {
+      "tsr": 24.0,
+      "subtask": 30.1,
+      "interaction": 50.51,
+      "motion": 47.64,
+      "score": 22.436
+    },
+    "P": {
+      "tsr": 9.82,
+      "subtask": 16.99,
+      "interaction": 58.19,
+      "motion": 47.08,
+      "score": 12.9693
+    },
+    "T": {
+      "tsr": 17.23,
+      "subtask": 22.09,
+      "interaction": 62.93,
+      "motion": 45.94,
+      "score": 17.0589
+    },
+    "M": {
+      "tsr": 18.53,
+      "subtask": 27.39,
+      "interaction": 76.86,
+      "motion": 46.56,
+      "score": 22.1427
+    },
+    "Overall": {
+      "tsr": 26.33,
+      "subtask": 32.02,
+      "interaction": 65.31,
+      "motion": 48.03,
+      "score": 25.0845
+    }
+  },
+  "settings": {
+    "ID": {
+      "n": 120,
+      "successes": 43,
+      "tsr": 35.8333,
+      "subtask": 39.5833
+    },
+    "V": {
+      "n": 120,
+      "successes": 16,
+      "tsr": 13.3333,
+      "subtask": 18.2917
+    },
+    "S": {
+      "n": 120,
+      "successes": 41,
+      "tsr": 34.1667,
+      "subtask": 40.8333
+    },
+    "B": {
+      "n": 119,
+      "successes": 32,
+      "tsr": 26.6667,
+      "subtask": 33.4028
+    },
+    "REC": {
+      "n": 120,
+      "successes": 26,
+      "tsr": 21.6667,
+      "subtask": 28.0
+    },
+    "OOD": {
+      "n": 359,
+      "successes": 89,
+      "tsr": 24.72223333333333,
+      "subtask": 30.8426
+    }
+  },
+  "tasks": {
+    "arrange_largest_number": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 11.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 7.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 13.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 3.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 35.0
+      }
+    },
+    "build_tower": {
+      "ID": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 50.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 20.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 8.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 6.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 16.0
+      }
+    },
+    "classify_objects_by_language": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 2.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 2.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 2.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 8.0
+      }
+    },
+    "clear_keyboard_then_close_laptop": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 12.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 12.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 18.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 12.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 6.0
+      }
+    },
+    "cover_blocks": {
+      "ID": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 62.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 3.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 62.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 28.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 20.0
+      }
+    },
+    "find_category_outlier": {
+      "ID": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 80.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 80.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 80.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 60.0
+      }
+    },
+    "fold_clothes": {
+      "ID": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 60.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 44.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 8.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 20.0
+      }
+    },
+    "hang_mugs": {
+      "ID": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 76.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 24.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 76.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 76.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 76.0
+      }
+    },
+    "hold_button_until_cue": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 6.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 4,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "hold_water_mug": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 20.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "imitate_sorting_sequence": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 1.0
+      }
+    },
+    "insert_key": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 9.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 3.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 6.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 15.0
+      }
+    },
+    "match_and_pick_from_conveyor": {
+      "ID": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 80.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 40.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "mirror_pair_layout": {
+      "ID": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 86.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 18.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 58.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 58.0
+      }
+    },
+    "pack_mixed_objects_into_box_v1": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 5.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 15.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 50.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 15.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 20.0
+      }
+    },
+    "place_between_references": {
+      "ID": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 60.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 60.0
+      }
+    },
+    "play_stacking_toy": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 2.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "pour_liquid_into_cup": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 40.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 40.0
+      }
+    },
+    "press_by_number": {
+      "ID": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 80.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 32.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 1,
+        "subtask": 44.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 46.0
+      }
+    },
+    "push_t": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "set_button_colors": {
+      "ID": {
+        "n": 5,
+        "successes": 4,
+        "subtask": 86.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 66.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 72.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      }
+    },
+    "solve_equation": {
+      "ID": {
+        "n": 5,
+        "successes": 2,
+        "subtask": 40.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 66.6667
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 0.0
+      }
+    },
+    "stack_bowls": {
+      "ID": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 9.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 5,
+        "subtask": 100.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 3,
+        "subtask": 66.0
+      }
+    },
+    "store_tools_in_toolbox": {
+      "ID": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 5.0
+      },
+      "V": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 10.0
+      },
+      "S": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 5.0
+      },
+      "B": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 5.0
+      },
+      "REC": {
+        "n": 5,
+        "successes": 0,
+        "subtask": 25.0
+      }
+    }
+  },
+  "model": "Pelican-Unify-2.0-Nano-Preview",
+  "team": "Pelican-Unify",
+  "evaluator": "evaluation600-v3",
+  "aggregation": "case mean within task and condition, then equal weight for tasks and conditions"
+}
